@@ -1,94 +1,122 @@
-# 🌿 Caroline Connor – Trauma Coaching & Therapy Website
 
-**Website:** https://carolineconnor.com.au  
-**Platform:** WordPress
+<div align="left">
 
----
+# Caroline Connor – Trauma Coaching & Therapy
 
-## 📌 Project Overview
+<a href="https://carolineconnor.com.au" target="_blank">🌐 Visit Website</a>
 
-**Caroline Connor** is a professional trauma coaching and therapy website designed to support individuals seeking emotional healing, personal growth, and wellbeing.
+![WordPress](https://img.shields.io/badge/Platform-WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Coaching](https://img.shields.io/badge/Category-Trauma%20Coaching-blue?style=for-the-badge)
+![Therapy](https://img.shields.io/badge/Service-Therapy%20%26%20Wellbeing-purple?style=for-the-badge)
 
-The platform presents a range of therapeutic services including **Psych-K® Therapy, MAP Method™, Hypnotherapy, EFT Tapping, and Holistic Coaching**, while creating a calm, safe, and trust-driven digital experience for visitors.
+<p>
+<strong>Platform:</strong> WordPress
+</p>
 
-The goal was to clearly communicate services, build credibility, and encourage client enquiries in a supportive and approachable manner.
+</div>
 
----
+<hr>
 
-## 🎯 Project Goals
+## 📌 Project Summary
 
-- Clearly present therapy and coaching services  
-- Build trust through calm, professional design  
-- Encourage enquiries and course engagement  
-- Deliver a flexible WordPress solution for ongoing content updates  
+This is a professional site offering a number of therapies and coaching; allowing users to explore and benefit from services to heal and develop themselves.
 
----
+Therapies offered include Psych-K® Therapy, MAP Method™, Hypnotherapy and EFT Tapping. The design aims to convey serenity and facilitate a trustworthy user experience.
 
-## 🚀 Key Features & Custom Development
+Good communication of service provision was required alongside good trust and a view to stimulating users to enquire about and participate in courses.
 
-### 🧠 Services & Therapy Presentation
-- Structured service pages for different therapy methods  
-- Easy-to-navigate service dropdowns  
-- Clear explanations focused on client understanding and comfort  
+<hr>
 
-### 📩 Enquiry & Lead Generation
-- Prominent contact and call-to-action buttons  
-- Simple enquiry flow for potential clients  
-- Conversion-focused placement without pressure  
+## 🎯 Objectives
 
-### 🎓 Courses & Client Stories
-- Dedicated sections for courses and learning programs  
-- Client stories to build credibility and emotional connection  
-- Content structured to support trust and reassurance  
+- Good communication of therapy and coaching provision.
+- Convey trust via a serene and professional design.
+- Increase enquires and participation in courses.
+- Provide an adaptable WordPress site to allow easy updating of content.
 
-### 🎨 Wellness-Focused UI & UX
-- Soft color palette and calming imagery  
-- Clean typography and spacing for readability  
-- Design aligned with mental health and wellbeing values  
+<hr>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised images and assets for fast loading  
-- Smooth navigation across content-heavy pages  
+## ⚙️ Features & Bespoke Development
 
----
+### Services & Therapy
 
-## 🏢 Business & Brand Context
+- Informational pages for each therapy type.
+- Easy access to sub-menu options for different services.
+- User-friendly information to enhance both comprehension and comfort.
 
-Caroline Connor provides **trauma-informed coaching and therapeutic services**, supporting individuals in emotional processing, healing, and personal transformation.
+### Enquiry/Lead Generation
 
-The website supports:
-- One-on-one therapy services  
-- Holistic and alternative healing methods  
-- Educational courses and programs  
-- Client trust and long-term engagement  
+- Highly visible enquiry and contact buttons.
+- Straightforward enquire process.
+- Non-intrusive conversion area.
 
-The design reflects **safety, compassion, professionalism, and clarity**, which are essential in mental health and coaching services.
+### Courses & User Experience
 
----
+- Areas of the site highlighting provision of courses.
+- User testimonials used to instil trust and further establish an emotional link.
+- Information organised to reinforce trust.
 
-## 🧰 Technical Stack
+### Wellbeing Themed Design
 
-- **CMS:** WordPress  
-- **Frontend:** HTML, CSS, JavaScript  
-- **Content:** Services, courses, blog, client stories  
-- **Forms:** Contact & enquiry forms  
-- **Performance:** Optimised for speed and mobile usability  
+- Soft colour scheme.
+- Legible and well spaced fonts.
+- Design that is consistent with wellbeing and mental health ethos.
 
----
+### Responsive & Optimised
 
-## 🎯 Outcome
+- Adaptable to desktop, tablet and mobile.
+- Website graphics and assets are optimised to ensure quick page load times.
+- Facilitates effortless access to information particularly on highly informational web pages.
 
-The final website delivers:
+<hr>
 
-- Clear communication of coaching and therapy services  
-- Strong trust-building and emotional engagement  
-- Improved enquiry and client connection flow  
-- Easy content management for ongoing updates  
-- A scalable foundation for future growth  
+## 🏢 About the Business & Brand
 
----
+Caroline Connor offers coaching and trauma aware therapies to help people explore, heal and develop.
 
-👤 **Author**  
-Developed by **Anjali Khare**  
-For portfolio and demonstration purposes.
+Her website facilitates:
+
+- Individual therapy
+- Wellness and alternative therapies
+- Training courses
+- Establishing and maintaining trust
+
+As previously mentioned, serenity, kindness, professionalism and good communication are integral to good mental health and coaching practice.
+
+<hr>
+
+## 🛠️ Tools Used
+
+| Category | Technology / Details |
+|---|---|
+| CMS | WordPress |
+| Front-end coding | HTML, CSS and JavaScript |
+| Site content | Information on services, training courses and blog, plus user experience testimonials. |
+| Forms | Contact and enquiry forms. |
+| Performance | Optimised for speed and mobile friendliness. |
+
+<hr>
+
+## 🚀 Achievements
+
+- Good service provision communication
+- Good trust establishment and emotional link
+- Better enquire and user engagement
+- Ease of updating content
+- Providence of a good platform for further development.
+
+<hr>
+
+## 👩‍💻 Author
+
+**Anjali Khare**
+
+Portfolio and exemplar use only.
+
+<hr>
+
+<div align="left">
+
+<a href="https://carolineconnor.com.au" target="_blank">🌐 Visit Caroline Connor</a>
+
+</div>
